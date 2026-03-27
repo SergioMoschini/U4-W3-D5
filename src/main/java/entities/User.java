@@ -11,13 +11,13 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String nome;
-    private String cognome;
-    private LocalDate dataNascita;
+    private String name;
+    private String surname;
+    private LocalDate dateOfBirth;
 
     @Column(unique = true)
     private String numeroTessera;
 
     @OneToMany(mappedBy = "user")
-    private List<Loan> prestiti;
+    private List<Loan> loans;
 }

@@ -13,10 +13,10 @@ public class Loan {
     private Long id;
 
     @ManyToOne
-    private User utente;
+    private User user;
 
     @ManyToOne
-    private Catalog elemento;
+    private Catalog element;
 
     private LocalDate dataInizioPrestito;
     private LocalDate dataRestituzionePrevista;

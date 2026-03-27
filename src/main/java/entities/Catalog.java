@@ -13,7 +13,7 @@ public abstract class Catalog {
     @Column(unique = true, nullable = false)
     private String isbn;
 
-    private String titolo;
+    private String title;
     private int annoPubblicazione;
     private int numeroPagine;
 
