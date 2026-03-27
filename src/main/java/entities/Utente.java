@@ -3,9 +3,10 @@ package entities;
 import jakarta.persistence.*;
 import java.time.LocalDate;
 import java.util.List;
+import java.util.UUID;
 
 @Entity
-public class User {
+public class Utente {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -16,8 +17,8 @@ public class User {
     private LocalDate dateOfBirth;
 
     @Column(unique = true)
-    private String numeroTessera;
+    private UUID numeroTessera;
 
-    @OneToMany(mappedBy = "user")
+    @OneToMany(mappedBy = "utente")
     private List<Loan> loans;
 }
